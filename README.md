@@ -1,6 +1,6 @@
 # Francis Chinedu Elendu
 
-Senior .NET Architect | Distributed Systems | Azure Cloud | Microservices  
+Senior .NET Developer | Distributed Systems | Azure Cloud | Microservices | Restful Web API  
 Dallas, TX | Open to Remote & Hybrid Senior Backend Opportunities  
 
 ---
